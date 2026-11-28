@@ -1,0 +1,15 @@
+<!-- pattern-lotus.svg -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" aria-hidden="true">
+<g fill="none" stroke="#D4AF37" stroke-width="1.6" opacity=".75">
+  <circle cx="120" cy="120" r="88"/>
+  <circle cx="120" cy="120" r="64"/>
+  <path d="M120 32 C132 72 150 88 190 96 C150 104 132 120 120 160 C108 120 90 104 50 96 C90 88 108 72 120 32Z"/>
+  <path d="M120 208 C108 168 90 152 50 144 C90 136 108 120 120 80 C132 120 150 136 190 144 C150 152 132 168 120 208Z" opacity=".6"/>
+  <path d="M32 120 C72 108 88 90 96 50 C104 90 120 108 160 120 C120 132 104 150 96 190 C88 150 72 132 32 120Z" opacity=".6"/>
+  <path d="M208 120 C168 132 152 150 144 190 C136 150 120 132 80 120 C120 108 136 90 144 50 C152 90 168 108 208 120Z" opacity=".6"/>
+</g>
+<g fill="#006D6F" opacity=".55">
+  <circle cx="120" cy="120" r="10"/>
+  <circle cx="120" cy="42" r="4"/><circle cx="120" cy="198" r="4"/><circle cx="42" cy="120" r="4"/><circle cx="198" cy="120" r="4"/>
+</g>
+</svg>

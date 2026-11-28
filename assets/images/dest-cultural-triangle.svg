@@ -1,0 +1,33 @@
+<!-- dest-cultural-triangle.svg -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-labelledby="ctTitle ctDesc">
+<title id="ctTitle">Cultural Triangle illustration</title>
+<desc id="ctDesc">Sigiriya rock, a white dagoba with a gold spire and lotus flowers in the Cultural Triangle.</desc>
+<defs>
+  <linearGradient id="ctSky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FAF9F3"/><stop offset="1" stop-color="#F1E5C9"/></linearGradient>
+  <linearGradient id="ctRock" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0B2D5B"/><stop offset="1" stop-color="#16417A"/></linearGradient>
+</defs>
+<rect width="800" height="600" fill="url(#ctSky)"/>
+<circle cx="640" cy="120" r="66" fill="#D4AF37"/>
+<path d="M0 420 Q160 340 320 400 T640 390 T800 410V600H0Z" fill="#006D6F" opacity=".25"/>
+<path d="M420 430 L475 160 H625 L680 430Z" fill="url(#ctRock)"/>
+<path d="M475 160 H625 L612 200 H488Z" fill="#09244A"/>
+<path d="M500 430 L525 215 M580 430 L585 205 M640 430 L635 230" stroke="#D4AF37" stroke-width="2" opacity=".35"/>
+<path d="M430 430 H690" stroke="#D4AF37" stroke-width="3"/>
+<g>
+  <path d="M120 430 Q120 350 200 350 Q280 350 280 430Z" fill="#FAF9F3"/>
+  <path d="M190 350 h20 v-45 h-20Z" fill="#D4AF37"/>
+  <path d="M200 305 l14 18 h-28Z" fill="#D4AF37"/>
+  <path d="M130 430 h140" stroke="#D4AF37" stroke-width="3"/>
+  <path d="M145 405 h110" stroke="#0B2D5B" stroke-width="2" opacity=".25"/>
+</g>
+<path d="M0 470 Q200 440 400 465 T800 460V600H0Z" fill="#0B2D5B" opacity=".92"/>
+<path d="M0 520 Q200 490 400 515 T800 510V600H0Z" fill="#006D6F"/>
+<g fill="#FAF9F3">
+  <g transform="translate(400 545)"><path d="M0 0 C-14 -32 -40 -38 -52 -25 C-36 -12 -18 2 0 0Z"/><path d="M0 0 C14 -32 40 -38 52 -25 C36 -12 18 2 0 0Z"/><path d="M0 0 C-7 -40 7 -40 0 -56 C-7 -40 7 -40 0 0Z" fill="#D4AF37"/></g>
+  <g transform="translate(300 560) scale(.7)"><path d="M0 0 C-14 -32 -40 -38 -52 -25 C-36 -12 -18 2 0 0Z"/><path d="M0 0 C14 -32 40 -38 52 -25 C36 -12 18 2 0 0Z"/><path d="M0 0 C-7 -40 7 -40 0 -56 C-7 -40 7 -40 0 0Z" fill="#D4AF37"/></g>
+</g>
+<path d="M90 250 q12-12 24 0 M120 230 q12-12 24 0" stroke="#0B2D5B" stroke-width="3" fill="none" opacity=".5"/>
+<rect y="572" width="800" height="28" fill="#0B2D5B"/>
+<path d="M20 586 h760" stroke="#D4AF37" stroke-width="1" opacity=".6"/>
+<g fill="#D4AF37"><path d="M60 578 72 586 60 594 48 586Z"/><path d="M140 578 152 586 140 594 128 586Z"/><path d="M220 578 232 586 220 594 208 586Z"/><path d="M300 578 312 586 300 594 288 586Z"/><path d="M380 578 392 586 380 594 368 586Z"/><path d="M460 578 472 586 460 594 448 586Z"/><path d="M540 578 552 586 540 594 528 586Z"/><path d="M620 578 632 586 620 594 608 586Z"/><path d="M700 578 712 586 700 594 688 586Z"/><path d="M780 578 792 586 780 594 768 586Z"/></g>
+</svg>

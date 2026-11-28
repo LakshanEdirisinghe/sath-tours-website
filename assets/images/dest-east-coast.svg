@@ -1,0 +1,36 @@
+<!-- dest-east-coast.svg -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-labelledby="eTitle eDesc">
+<title id="eTitle">East Coast illustration</title>
+<desc id="eDesc">A fishing boat on rolling turquoise waves, leaning palms and a bright sun on Sri Lanka's east coast.</desc>
+<defs>
+  <linearGradient id="eSky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FAF9F3"/><stop offset="1" stop-color="#E8EEDF"/></linearGradient>
+  <linearGradient id="eSea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2A8F90"/><stop offset="1" stop-color="#00595B"/></linearGradient>
+</defs>
+<rect width="800" height="600" fill="url(#eSky)"/>
+<circle cx="640" cy="140" r="72" fill="#D4AF37"/>
+<path d="M0 300 Q200 250 400 300 T800 295V600H0Z" fill="url(#eSea)"/>
+<g stroke="#FAF9F3" fill="none" opacity=".45">
+  <path d="M0 330 Q100 300 200 330 T400 325 T600 330 T800 325" stroke-width="5"/>
+  <path d="M0 380 Q100 350 200 380 T400 375 T600 380 T800 375" stroke-width="4" opacity=".6"/>
+  <path d="M0 440 Q100 410 200 440 T400 435 T600 440 T800 435" stroke-width="3" opacity=".4"/>
+</g>
+<g transform="translate(280 390)">
+  <path d="M0 40 Q80 90 170 40 L150 90 Q80 110 20 90Z" fill="#0B2D5B"/>
+  <path d="M70 40 V-30 L110 20Z" fill="#FAF9F3"/>
+  <path d="M70 40 V-30 L40 20Z" fill="#D4AF37"/>
+  <path d="M0 90 H170" stroke="#D4AF37" stroke-width="4"/>
+</g>
+<g stroke="#0B2D5B" stroke-width="8" fill="none" stroke-linecap="round">
+  <path d="M90 470 Q110 360 95 290"/>
+  <path d="M95 290 Q55 255 30 275 M95 290 Q135 245 165 265 M95 290 Q65 235 50 225 M95 290 Q130 240 155 230"/>
+</g>
+<g stroke="#0B2D5B" stroke-width="7" fill="none" stroke-linecap="round" opacity=".8">
+  <path d="M710 480 Q730 380 715 315"/>
+  <path d="M715 315 Q685 285 662 305 M715 315 Q750 270 775 290"/>
+</g>
+<path d="M0 520 Q200 490 400 515 T800 510V600H0Z" fill="#E8D9B5"/>
+<path d="M0 555 Q200 530 400 550 T800 545V600H0Z" fill="#D4AF37" opacity=".35"/>
+<rect y="572" width="800" height="28" fill="#0B2D5B"/>
+<path d="M20 586 h760" stroke="#D4AF37" stroke-width="1" opacity=".6"/>
+<g fill="#D4AF37"><path d="M60 578 72 586 60 594 48 586Z"/><path d="M140 578 152 586 140 594 128 586Z"/><path d="M220 578 232 586 220 594 208 586Z"/><path d="M300 578 312 586 300 594 288 586Z"/><path d="M380 578 392 586 380 594 368 586Z"/><path d="M460 578 472 586 460 594 448 586Z"/><path d="M540 578 552 586 540 594 528 586Z"/><path d="M620 578 632 586 620 594 608 586Z"/><path d="M700 578 712 586 700 594 688 586Z"/><path d="M780 578 792 586 780 594 768 586Z"/></g>
+</svg>

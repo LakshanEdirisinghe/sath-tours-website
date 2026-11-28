@@ -1,0 +1,37 @@
+<!-- map-kandy.svg -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-labelledby="mTitle mDesc">
+<title id="mTitle">Kandy location illustration</title>
+<desc id="mDesc">An abstract map of Sri Lanka's central hills with a gold pin marking Kandy.</desc>
+<defs>
+  <linearGradient id="mBg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FAF9F3"/><stop offset="1" stop-color="#E6EDE2"/></linearGradient>
+</defs>
+<rect width="800" height="500" fill="url(#mBg)"/>
+<g fill="none" stroke="#006D6F" stroke-width="1.6" opacity=".25">
+  <path d="M-20 90 Q200 20 420 90 T820 70"/>
+  <path d="M-20 150 Q200 80 420 150 T820 130"/>
+  <path d="M-20 210 Q200 140 420 210 T820 190"/>
+  <path d="M-20 270 Q200 200 420 270 T820 250"/>
+  <path d="M-20 330 Q200 260 420 330 T820 310"/>
+  <path d="M-20 390 Q200 320 420 390 T820 370"/>
+  <path d="M-20 450 Q200 380 420 450 T820 430"/>
+</g>
+<g fill="none" stroke="#0B2D5B" stroke-width="2" opacity=".22">
+  <path d="M80 0 Q160 140 120 260 T200 500"/>
+  <path d="M300 0 Q340 120 300 240 T360 500"/>
+  <path d="M560 0 Q600 160 540 280 T620 500"/>
+</g>
+<g fill="#006D6F" opacity=".18">
+  <path d="M0 340 Q120 280 240 330 T480 320 T800 340V500H0Z"/>
+  <path d="M0 390 Q140 340 280 385 T560 375 T800 390V500H0Z" opacity=".6"/>
+</g>
+<g transform="translate(400 230)">
+  <path d="M0 58 C-28 30 -48 8 -48 -16 A48 48 0 1 1 48 -16 C48 8 28 30 0 58Z" fill="#D4AF37" stroke="#0B2D5B" stroke-width="4"/>
+  <circle cx="0" cy="-16" r="16" fill="#0B2D5B"/>
+  <circle cx="0" cy="-16" r="6" fill="#FAF9F3"/>
+</g>
+<g fill="#0B2D5B" opacity=".6" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700">
+  <text x="430" y="250">KANDY</text>
+  <text x="430" y="268" font-size="11" font-weight="400" fill="#5D6672">Main office</text>
+</g>
+<circle cx="400" cy="230" r="110" fill="none" stroke="#D4AF37" stroke-width="1.5" stroke-dasharray="4 8" opacity=".7"/>
+</svg>

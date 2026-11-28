@@ -1,0 +1,6 @@
+<!-- favicon.svg -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<rect width="64" height="64" rx="14" fill="#0B2D5B"/>
+<path d="M32 12 C35 22 40 27 50 29 C40 31 35 36 32 46 C29 36 24 31 14 29 C24 27 29 22 32 12Z" fill="#D4AF37"/>
+<circle cx="32" cy="29" r="4" fill="#006D6F"/>
+</svg>
