@@ -3,6 +3,8 @@
    ============================================================ */
 .topbar {
     background-color: var(--brown);
+    font-family:Lora;
+
 }
 
 .carousel-item {
@@ -15,33 +17,6 @@
     height: 100%;
     object-fit: cover;
 }
-
-/* .topbar_hover a {
-    display: inline-block;
-    padding: 0 .25rem;
-    margin: 0 -.25rem;
-    border-radius: 4px;
-    background-image: linear-gradient(var(--gold), var(--gold));
-    background-repeat: no-repeat;
-    background-position: left center;
-    background-size: 0 100%;
-    transition: color .3s ease-in-out, background-size .3s ease-in-out;
-}
-
-.topbar_hover a:hover,
-.topbar_hover a:focus-visible {
-    color: #000000 !important;
-    background-size: 100% 100%;
-} */
-
-
-/* .deep {
-    background: var(--color-cream-deep)
-}
-
-.section {
-    padding: var(--sp-5) 0
-} */
 
 /* story-style destination slider */
 .story-row {

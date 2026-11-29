@@ -1,223 +1,174 @@
 <!doctype html>
 <html lang="en">
 
-    <head>
-        <meta charset="utf-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1">
-        <title>Bootstrap demo</title>
-        <link
-            href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css"
-            rel="stylesheet"
-            integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX"
-            crossorigin="anonymous">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Bootstrap demo</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
 
-        <link rel="stylesheet" href="assets/css/tokens.css">
-        <link rel="stylesheet" href="assets/css/main.css">
-    </head>
+    <link rel="stylesheet" href="assets/css/tokens.css">
+    <link rel="stylesheet" href="assets/css/main.css">
+    <link rel="stylesheet" href="assets/css/fonts.css">
 
-    <body>
-        <header class="site-header" data-header>
-            <!-- upper navbar -->
-            <div class="topbar">
-                <div class="container-fluid d-none  text-center d-lg-block">
-                    <div class="row align-items-center">
-                        <div class="col topbar_hover">
-                            <a class="text-decoration-none text-light"
-                                href="https://maps.app.goo.gl/7dLXLwv4eAPYT8VA7">Kandy,
-                                Sri Lanka · Island-wide tours</a>
-                        </div>
+</head>
 
-                        <div class="col topbar_hover ">
-                            <a href="tel:+94704420441"
-                                class="text-decoration-none text-light"><span
-                                    class="icon  icon-phone"
-                                    aria-hidden="true"></span>070 442
-                                0441</a>
-                        </div>
-                        <div class="col topbar_hover">
-                            <a href="mailto:info@sathtours.com"
-                                class="text-decoration-none text-light"><span
-                                    class="icon icon-mail"
-                                    aria-hidden="true"></span>info@sathtours.com</a>
-                        </div>
-
+<body>
+    <header class="site-header" data-header>
+        <!-- upper navbar -->
+        <div class="topbar">
+            <div class="container d-none  text-center d-lg-block">
+                <div class="row align-items-center">
+                    <div class="col ">
+                        <i class="bi bi-geo-alt-fill text-light"></i><a class="text-decoration-none text-light"
+                            href="https://maps.app.goo.gl/9oThNvTL9y9YfRyV7" target="_blank"> Kandy, Sri Lanka</a>
                     </div>
-                </div>
 
+                    <div class="col text-light">
+                        Here to help, 24/7
+                    </div>
+                    <div class="col">
+                        <a href="https://mail.google.com" target="_blank" class="text-decoration-none text-light"><span
+                                class="icon icon-mail" aria-hidden="true"></span>info@sathtours.com</a>
+                    </div>
+
+                </div>
             </div>
 
-            <!-- main navbar -->
-            <nav class="navbar navbar-expand-lg bg-body-tertiary">
-                <div class="container-fluid">
-                    <a class="navbar-brand" href="#">Navbar</a>
-                    <button class="navbar-toggler" type="button"
-                        data-bs-toggle="collapse"
-                        data-bs-target="#navbarSupportedContent"
-                        aria-controls="navbarSupportedContent"
-                        aria-expanded="false" aria-label="Toggle navigation">
-                        <span class="navbar-toggler-icon"></span>
-                    </button>
-                    <div class="collapse navbar-collapse"
-                        id="navbarSupportedContent">
-                        <ul class="navbar-nav me-auto mb-2 mb-lg-0">
-                            <li class="nav-item">
-                                <a class="nav-link active" aria-current="page"
-                                    href="#">Home</a>
-                            </li>
-                            <li class="nav-item">
-                                <a class="nav-link" href="#">Link</a>
-                            </li>
-                            <li class="nav-item dropdown">
-                                <a class="nav-link dropdown-toggle" href="#"
-                                    role="button" data-bs-toggle="dropdown"
-                                    aria-expanded="false">
-                                    Dropdown
-                                </a>
-                                <ul class="dropdown-menu">
-                                    <li><a class="dropdown-item"
-                                            href="#">Action</a></li>
-                                    <li><a class="dropdown-item"
-                                            href="#">Another action</a></li>
-                                    <li>
-                                        <hr class="dropdown-divider">
-                                    </li>
-                                    <li><a class="dropdown-item"
-                                            href="#">Something else
-                                            here</a></li>
-                                </ul>
-                            </li>
-                            <li class="nav-item">
-                                <a class="nav-link disabled"
-                                    aria-disabled="true">Disabled</a>
-                            </li>
-                        </ul>
-                        <form class="d-flex" role="search">
-                            <input class="form-control me-2" type="search"
-                                placeholder="Search" aria-label="Search" />
-                            <button class="btn btn-outline-success"
-                                type="submit">Search</button>
-                        </form>
-                    </div>
-                </div>
-            </nav>
-        </header>
-        <main>
-            <!-- carousel -->
-            <section id="carouselExampleCaptions" class="carousel slide">
-                <div class="carousel-indicators">
-                    <button type="button"
-                        data-bs-target="#carouselExampleCaptions"
-                        data-bs-slide-to="0" class="active"
-                        aria-current="true" aria-label="Slide 1"></button>
-                    <button type="button"
-                        data-bs-target="#carouselExampleCaptions"
-                        data-bs-slide-to="1"
-                        aria-label="Slide 2"></button>
-                    <button type="button"
-                        data-bs-target="#carouselExampleCaptions"
-                        data-bs-slide-to="2"
-                        aria-label="Slide 3"></button>
-                </div>
-                <div class="carousel-inner">
-                    <div class="carousel-item active">
-                        <img
-                            src="assets/images/sajith-sukumaran-Udb75nXcBJ0-unsplash.jpg"
-                            class="d-block w-100" alt="...">
-                        <div class="carousel-caption d-none d-md-block">
-                            <h5>First slide label</h5>
-                            <p>Some representative placeholder content for the
-                                first slide.</p>
-                        </div>
-                    </div>
-                    <div class="carousel-item">
-                        <img
-                            src="assets/images/rafael-peier-0V1-PbW-pig-unsplash.jpg"
-                            class="d-block w-100" alt="...">
-                        <div class="carousel-caption d-none d-md-block">
-                            <h5>Second slide label</h5>
-                            <p>Some representative placeholder content for the
-                                second slide.</p>
-                        </div>
-                    </div>
-                    <div class="carousel-item">
-                        <img
-                            src="assets/images/thilina-alagiyawanna-Xtbof2fGlH8-unsplash.jpg"
-                            class="d-block w-100"
-                            alt="...">
-                        <div class="carousel-caption d-none d-md-block">
-                            <h5>Third slide label</h5>
-                            <p>Some representative placeholder content for the
-                                third slide.</p>
-                        </div>
-                    </div>
-                </div>
-                <button class="carousel-control-prev" type="button"
-                    data-bs-target="#carouselExampleCaptions"
-                    data-bs-slide="prev">
-                    <span class="carousel-control-prev-icon"
-                        aria-hidden="true"></span>
-                    <span class="visually-hidden">Previous</span>
+        </div>
+
+        <!-- main navbar -->
+        <nav class="navbar navbar-expand-lg bg-body-tertiary">
+            <div class="container-fluid">
+                <a class="navbar-brand" href="#">Navbar</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent"
+                    aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
                 </button>
-                <button class="carousel-control-next" type="button"
-                    data-bs-target="#carouselExampleCaptions"
-                    data-bs-slide="next">
-                    <span class="carousel-control-next-icon"
-                        aria-hidden="true"></span>
-                    <span class="visually-hidden">Next</span>
-                </button>
-
-            </section>
-
-            <!-- Why us -->
-
-            <section class="section deep">
-                <div class="container">
-                    <h2 class="text-center">Why SATH Tours ?</h2>
-                    <p class="text-center">Travel with Confidence</p>
-                    <div class="story-row" role="list"><a class="story"
-                            role="listitem" href="destinations.html"><span><img
-                                    src="assets/images/kandy.svg"
-                                    alt="Temple of the Tooth and Kandy lake, golden light"
-                                    loading=lazy class></span>One Accountable Consultant</a><a
-                            class="story" role="listitem"
-                            href="destinations.html"><span><img
-                                    src="assets/images/ella.svg"
-                                    alt="Ella hill-country view with tea terraces"
-                                    loading=lazy class></span>Private Driver-Guide
-</a><a
-                            class="story" role="listitem"
-                            href="destinations.html"><span><img
-                                    src="assets/images/galle.svg"
-                                    alt="Galle Fort lighthouse and ramparts"
-                                    loading=lazy class></span>Price Guarantee</a><a
-                            class="story" role="listitem"
-                            href="destinations.html"><span><img
-                                    src="assets/images/sigiriya.svg"
-                                    alt="Sigiriya rock and Cultural Triangle ruins"
-                                    loading=lazy class></span>24/7 In-Country Support</a><a
-                            class="story" role="listitem"
-                            href="destinations.html"><span><img
-                                    src="assets/images/yala.svg"
-                                    alt="Leopard habitat at Yala National Park, jeep safari at dawn"
-                                    loading=lazy
-                                    class></span>Reliable Partner</a><a class="story"
-                            role="listitem"
-                            href="destinations.html"><span><img
-                                    src="assets/images/jaffna.svg"
-                                    alt="Jaffna Nallur temple gopuram"
-                                    loading=lazy class></span>Safe & Seamless Travel</a></div>
+                <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                    <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                        <li class="nav-item">
+                            <a class="nav-link active" aria-current="page" href="#">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#">Link</a>
+                        </li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+                                aria-expanded="false">
+                                Dropdown
+                            </a>
+                            <ul class="dropdown-menu">
+                                <li><a class="dropdown-item" href="#">Action</a></li>
+                                <li><a class="dropdown-item" href="#">Another action</a></li>
+                                <li>
+                                    <hr class="dropdown-divider">
+                                </li>
+                                <li><a class="dropdown-item" href="#">Something else
+                                        here</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link disabled" aria-disabled="true">Disabled</a>
+                        </li>
+                    </ul>
+                    <form class="d-flex" role="search">
+                        <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search" />
+                        <button class="btn btn-outline-success" type="submit">Search</button>
+                    </form>
                 </div>
-            </section>
-        </main>
+            </div>
+        </nav>
+    </header>
+    <main>
+        <!-- carousel -->
+        <section id="carouselExampleCaptions" class="carousel slide">
+            <div class="carousel-indicators">
+                <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="0" class="active"
+                    aria-current="true" aria-label="Slide 1"></button>
+                <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="1"
+                    aria-label="Slide 2"></button>
+                <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="2"
+                    aria-label="Slide 3"></button>
+            </div>
+            <div class="carousel-inner">
+                <div class="carousel-item active">
+                    <img src="assets/images/sajith-sukumaran-Udb75nXcBJ0-unsplash.jpg" class="d-block w-100" alt="...">
+                    <div class="carousel-caption d-none d-md-block">
+                        <h5>First slide label</h5>
+                        <p>Some representative placeholder content for the
+                            first slide.</p>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <img src="assets/images/rafael-peier-0V1-PbW-pig-unsplash.jpg" class="d-block w-100" alt="...">
+                    <div class="carousel-caption d-none d-md-block">
+                        <h5>Second slide label</h5>
+                        <p>Some representative placeholder content for the
+                            second slide.</p>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <img src="assets/images/thilina-alagiyawanna-Xtbof2fGlH8-unsplash.jpg" class="d-block w-100"
+                        alt="...">
+                    <div class="carousel-caption d-none d-md-block">
+                        <h5>Third slide label</h5>
+                        <p>Some representative placeholder content for the
+                            third slide.</p>
+                    </div>
+                </div>
+            </div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleCaptions"
+                data-bs-slide="prev">
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Previous</span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleCaptions"
+                data-bs-slide="next">
+                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Next</span>
+            </button>
 
-        <footer>
-            <!-- ... -->
-        </footer>
+        </section>
 
-        <script
-            src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"
-            integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu"
-            crossorigin="anonymous"></script>
-    </body>
+        <!-- Why us -->
+
+        <section class="section deep">
+            <div class="container">
+                <h2 class="text-center">Why SATH Tours ?</h2>
+                <p class="text-center">Travel with Confidence</p>
+                <div class="story-row" role="list"><a class="story" role="listitem" href="destinations.html"><span><img
+                                src="assets/images/kandy.svg" alt="Temple of the Tooth and Kandy lake, golden light"
+                                loading=lazy class></span>One Accountable Consultant</a><a class="story" role="listitem"
+                        href="destinations.html"><span><img src="assets/images/ella.svg"
+                                alt="Ella hill-country view with tea terraces" loading=lazy class></span>Private
+                        Driver-Guide
+                    </a><a class="story" role="listitem" href="destinations.html"><span><img
+                                src="assets/images/galle.svg" alt="Galle Fort lighthouse and ramparts" loading=lazy
+                                class></span>Price Guarantee</a><a class="story" role="listitem"
+                        href="destinations.html"><span><img src="assets/images/sigiriya.svg"
+                                alt="Sigiriya rock and Cultural Triangle ruins" loading=lazy class></span>24/7
+                        In-Country Support</a><a class="story" role="listitem" href="destinations.html"><span><img
+                                src="assets/images/yala.svg"
+                                alt="Leopard habitat at Yala National Park, jeep safari at dawn" loading=lazy
+                                class></span>Reliable Partner</a><a class="story" role="listitem"
+                        href="destinations.html"><span><img src="assets/images/jaffna.svg"
+                                alt="Jaffna Nallur temple gopuram" loading=lazy class></span>Safe & Seamless Travel</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <!-- ... -->
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu"
+        crossorigin="anonymous"></script>
+</body>
 
 </html>
