@@ -3,6 +3,8 @@
    ============================================================ */
 .topbar {
     background-color: var(--brown);
+    font-family:Lora;
+
 }
 
 .carousel-item {
