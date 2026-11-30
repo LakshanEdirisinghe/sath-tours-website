@@ -2,6 +2,14 @@
    SATH Tours — Kandyan (Udarata) heritage × Instagram-style components
    Palette: Navy #0B2D5B · Gold #D4AF37 · Cream #FAF9F3 · Charcoal #333
    ===================================================================== */
+@font-face {
+  font-family: "Google Sans Flex";
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url("../../fonts/GoogleSansFlex-VariableFont_ROND,opsz,slnt,wdth,wght.ttf") format("truetype")
+}
+
 :root {
   --navy: #0B2D5B;
   --navy-2: #14407F;
@@ -22,7 +30,7 @@
   --sh: 0 12px 34px rgba(11, 45, 91, .10);
   --sh-lg: 0 24px 60px rgba(11, 45, 91, .16);
   --r: 24px;
-  --font: "Segoe UI", system-ui, -apple-system, "Helvetica Neue", Arial, sans-serif;
+  --font: "Google Sans Flex", sans-serif;
   --bs-body-font-family: var(--font);
   --bs-body-bg: var(--cream);
   --bs-body-color: var(--ink);
@@ -809,7 +817,7 @@ img.ph {
   position: relative;
   z-index: 1;
   text-align: center;
-  font-size: clamp(2rem, 6vw, 4.5rem);
+  font-size: clamp(6rem, 6vw, 4.5rem);
   font-weight: 700;
   line-height: 1.15;
   text-shadow: 0 3px 12px rgba(0, 0, 0, .75)
@@ -820,7 +828,7 @@ img.ph {
 }
 
 .hero-message__highlight {
-  color: var(--gold-2)
+  color: var(--gold-2);
 }
 
 .hero-message__support {
