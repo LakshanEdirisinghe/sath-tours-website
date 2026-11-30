@@ -2,30 +2,6 @@
    SATH Tours — Kandyan (Udarata) heritage × Instagram-style components
    Palette: Navy #0B2D5B · Gold #D4AF37 · Cream #FAF9F3 · Charcoal #333
    ===================================================================== */
-@font-face {
-  font-family: "Tinos";
-  font-style: normal;
-  font-weight: 400;
-  font-display: swap;
-  src: url("../fonts/tinos-latin-400-normal.woff2") format("woff2")
-}
-
-@font-face {
-  font-family: "Tinos";
-  font-style: italic;
-  font-weight: 400;
-  font-display: swap;
-  src: url("../fonts/tinos-latin-400-italic.woff2") format("woff2")
-}
-
-@font-face {
-  font-family: "Tinos";
-  font-style: normal;
-  font-weight: 700;
-  font-display: swap;
-  src: url("../fonts/tinos-latin-700-normal.woff2") format("woff2")
-}
-
 :root {
   --navy: #0B2D5B;
   --navy-2: #14407F;
@@ -46,7 +22,7 @@
   --sh: 0 12px 34px rgba(11, 45, 91, .10);
   --sh-lg: 0 24px 60px rgba(11, 45, 91, .16);
   --r: 24px;
-  --font: "Tinos", "Times New Roman", Times, "Liberation Serif", serif;
+  --font: "Segoe UI", system-ui, -apple-system, "Helvetica Neue", Arial, sans-serif;
   --bs-body-font-family: var(--font);
   --bs-body-bg: var(--cream);
   --bs-body-color: var(--ink);
@@ -165,11 +141,6 @@ img {
 .site-footer .liyawel {
   height: 61px;
   background-size: 45px 61px
-}
-
-.hero .liyawel--bottom {
-  height: 30px;
-  background-size: 22px 30px
 }
 
 .page-hero .liyawel--bottom {
@@ -765,7 +736,6 @@ img.ph {
   border-radius: inherit
 }
 
-.hero-photo,
 .hero-card,
 .quote-photo,
 .collage-a {
@@ -777,11 +747,6 @@ img.ph {
   border: 6px solid #fff;
   outline: 2px solid rgba(212, 175, 55, .65);
   outline-offset: 4px
-}
-
-.hero-photo,
-.collage-a {
-  aspect-ratio: 4/5
 }
 
 .hero-card {
@@ -828,171 +793,69 @@ img.ph {
 /* ------------------------------------------------ hero */
 .hero {
   position: relative;
-  padding: 2rem 0 4.2rem;
-  background-image: url("../img/thilina-alagiyawanna-Xtbof2fGlH8-unsplash.jpg");
-  background-repeat: no-repeat;
-
-  /* Scale the image to cover the entire container without stretching */
-  background-size: cover;
-
-  /* Center the image */
-  background-position: center;
-
-  /* Optional: Keep the background fixed while scrolling */
-  background-attachment: fixed;
-}
-
-.hero-panel {
-  position: relative;
-  border-radius: 36px;
-  padding: 4rem 3.5rem;
-  /* background: linear-gradient(135deg, #FFF9E6 0%, #F5EFDB 42%, #E6EDF7 100%); */
-
-  border: 1px solid rgba(212, 175, 55, .35);
-  box-shadow: var(--sh);
-  overflow: hidden
-}
-
-.hero-copy {
-  position: relative;
-  z-index: 2
-}
-
-.hero-title {
-  font-weight: 400;
-  font-size: clamp(2.4rem, 5vw, 3.9rem);
-  letter-spacing: -.02em;
-  line-height: 1.08;
-  margin: 0 0 1rem
-}
-
-.hero-title strong {
-  font-weight: 700;
-  background: linear-gradient(135deg, #0B2D5B 10%, #14407F 60%, #B8901F 100%);
-  -webkit-background-clip: text;
-  background-clip: text;
-  color: transparent
-}
-
-.hero-sub {
-  font-size: clamp(1.3rem, 2.2vw, 1.7rem);
-  color: var(--navy);
-  margin-bottom: 1rem
-}
-
-.hero-sub strong {
-  font-weight: 700
-}
-
-.hero-text {
-  max-width: 52ch;
-  color: #4a5160
-}
-
-.hero-points {
-  list-style: none;
-  padding: 0;
-  margin: 1.2rem 0 1.8rem;
   display: grid;
-  gap: .5rem
-}
-
-.hero-points li {
-  display: flex;
-  gap: .6rem;
-  align-items: center
-}
-
-.hero-points .ic {
-  background: var(--grad-gold);
-  color: var(--navy-3);
-  border-radius: 50%;
-  padding: 3px;
-  width: 1.4rem;
-  height: 1.4rem;
-  stroke-width: 2.4
-}
-
-.hero-cta {
-  display: flex;
-  flex-wrap: wrap;
-  gap: .9rem
-}
-
-.hero-contact {
-  display: flex;
-  flex-wrap: wrap;
-  gap: .5rem 1.4rem;
-  margin-top: 1.6rem;
-  font-size: .98rem
-}
-
-.hero-contact a {
-  display: inline-flex;
-  gap: .4rem;
   align-items: center;
-  color: var(--navy)
+  min-height: calc(100vh - 113px);
+  min-height: calc(100svh - 113px);
+  padding: 1rem 0 2rem;
+  background-image: linear-gradient(rgba(0, 0, 0, .5), rgba(0, 0, 0, .5)), url("../img/thilina-alagiyawanna-Xtbof2fGlH8-unsplash.jpg");
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed
 }
 
-.hero-contact .ic {
-  color: var(--gold-3)
-}
-
-.hero-visual {
+.hero-message {
   position: relative;
-  max-width: 500px;
-  margin-inline: auto;
-  z-index: 2
+  z-index: 1;
+  text-align: center;
+  font-size: clamp(2rem, 6vw, 4.5rem);
+  font-weight: 700;
+  line-height: 1.15;
+  text-shadow: 0 3px 12px rgba(0, 0, 0, .75)
 }
 
-.ig-post-card {
-  position: absolute;
-  left: -30px;
-  bottom: 48px;
-  background: #fff;
-  border-radius: 18px;
-  padding: .8rem 1rem;
-  box-shadow: var(--sh-lg);
-  min-width: 220px;
-  z-index: 3
+.hero-message p {
+  margin: 0
 }
 
-.ig-head {
-  display: flex;
-  gap: .6rem;
-  align-items: center;
-  margin-bottom: .5rem
+.hero-message__highlight {
+  color: var(--gold-2)
 }
 
-.ig-head img {
-  border-radius: 50%;
-  padding: 2px;
-  background: var(--ring);
-  width: 38px;
-  height: 38px;
-  object-fit: cover
+.hero-message__support {
+  color: #fff
 }
 
-.ig-head b {
-  display: block;
-  font-size: .98rem;
-  line-height: 1.1
+.hero .liyawel--bottom {
+  height: 30px;
+  background-size: 22px 30px
 }
 
-.ig-head small {
-  color: var(--muted);
-  font-size: .8rem
+@media(max-width:767.98px) {
+  .hero {
+    min-height: calc(100vh - 113px);
+    min-height: calc(100svh - 113px);
+    padding: .5rem 0 1.5rem
+  }
 }
 
-.ig-actions {
-  display: flex;
-  gap: .8rem;
-  color: var(--navy)
+@media(max-width:575.98px) {
+  .hero {
+    min-height: calc(100vh - 94px);
+    min-height: calc(100svh - 94px);
+    padding: .25rem 0 1.2rem
+  }
+
+  .hero-message {
+    font-size: clamp(1rem, 5vw, 2rem)
+  }
 }
 
-.ig-actions .ic {
-  width: 1.35rem;
-  height: 1.35rem
+@media(max-height:800px) and (min-width:576px) {
+  .hero {
+    padding: .4rem 0 1.5rem
+  }
 }
 
 .chip-float {
@@ -1015,25 +878,8 @@ img.ph {
   color: var(--gold-3)
 }
 
-.story-stack {
-  position: absolute;
-  right: -26px;
-  bottom: 110px;
-  display: grid;
-  gap: .6rem;
-  z-index: 3
-}
-
-.float-a {
-  animation: floaty 6s ease-in-out infinite
-}
-
 .float-b {
   animation: floaty 7s ease-in-out infinite .6s
-}
-
-.float-c {
-  animation: floaty 8s ease-in-out infinite 1.2s
 }
 
 @keyframes floaty {
@@ -1049,43 +895,8 @@ img.ph {
 }
 
 @media(max-width:991.98px) {
-  .hero-panel {
-    padding: 2.2rem 1.4rem
-  }
-
-  .ig-post-card {
-    left: -6px
-  }
-
-  .story-stack {
-    right: -6px
-  }
-
   .chip-float {
     right: -4px
-  }
-}
-
-@media(max-width:575.98px) {
-  .hero {
-    padding-top: 1rem
-  }
-
-  .hero-panel {
-    border-radius: 26px
-  }
-
-  .ig-post-card {
-    min-width: 190px;
-    bottom: 24px
-  }
-
-  .story-stack {
-    display: none
-  }
-
-  .hero-cta .btn {
-    flex: 1 1 100%
   }
 }
 
@@ -1115,12 +926,6 @@ img.ph {
 .story--lg {
   width: 96px;
   height: 96px
-}
-
-.story-stack .story {
-  width: 62px;
-  height: 62px;
-  box-shadow: var(--sh)
 }
 
 a.story:hover,
@@ -3454,122 +3259,6 @@ select.field {
   }
 }
 
-/* Keep the home header and hero within the initial viewport. */
-.hero {
-  display: grid;
-  align-items: center;
-  min-height: calc(100vh - 113px);
-  min-height: calc(100svh - 113px);
-  padding: 1rem 0 2rem
-}
-
-.hero-panel {
-  padding: clamp(1.5rem, 4vh, 2.75rem) clamp(1.5rem, 4vw, 3.5rem)
-}
-
-.hero-visual {
-  max-width: min(100%, 64svh)
-}
-
-.hero-photo {
-  aspect-ratio: 4 / 3
-}
-
-@media(min-width:768px) and (max-width:991.98px) {
-  .hero .row>.col-lg-6 {
-    flex: 0 0 50%;
-    width: 50%
-  }
-
-  .hero-panel {
-    padding: 1.5rem 1.2rem
-  }
-
-  .hero-title {
-    font-size: clamp(1.7rem, 3.8vw, 2.1rem);
-    line-height: 1.04;
-    margin-bottom: .45rem
-  }
-
-  .hero-sub {
-    font-size: clamp(1rem, 2.2vw, 1.2rem);
-    line-height: 1.25;
-    margin-bottom: .45rem
-  }
-
-  .hero-text {
-    font-size: .88rem;
-    line-height: 1.35;
-    margin-bottom: .4rem
-  }
-
-  .hero-points {
-    margin: .5rem 0 .6rem;
-    gap: .2rem;
-    font-size: .82rem;
-    line-height: 1.2
-  }
-
-  .hero-contact {
-    display: none
-  }
-
-  .hero-cta {
-    gap: .5rem
-  }
-
-  .hero-cta .btn {
-    padding: .6rem .75rem;
-    font-size: .95rem
-  }
-
-  .hero-visual {
-    max-width: min(100%, 42svh)
-  }
-}
-
-@media(max-width:767.98px) {
-  .hero {
-    min-height: calc(100vh - 113px);
-    min-height: calc(100svh - 113px);
-    padding: .5rem 0 1.5rem
-  }
-
-  .hero-panel {
-    padding: 1.4rem 1.2rem 1.6rem
-  }
-
-  .hero .row.g-4 {
-    --bs-gutter-y: .75rem
-  }
-
-  .hero-title {
-    font-size: clamp(2rem, 6vw, 2.6rem);
-    margin-bottom: .6rem
-  }
-
-  .hero-sub {
-    font-size: clamp(1.1rem, 3.8vw, 1.4rem);
-    margin-bottom: .6rem
-  }
-
-  .hero-points {
-    margin: .8rem 0 1rem
-  }
-
-  .hero-contact {
-    margin-top: .9rem
-  }
-
-  .hero-visual {
-    max-width: min(100%, 36svh)
-  }
-
-  .hero-photo {
-    aspect-ratio: 16 / 10
-  }
-}
-
 @media(max-width:575.98px) {
   .topbar .container {
     min-height: 32px
@@ -3601,156 +3290,6 @@ select.field {
     display: none
   }
 
-  .hero {
-    min-height: calc(100vh - 94px);
-    min-height: calc(100svh - 94px);
-    padding: .25rem 0 1.2rem
-  }
-
-  .hero-panel {
-    padding: 1rem .85rem 1.25rem;
-    border-radius: 22px
-  }
-
-  .hero .row.g-4 {
-    --bs-gutter-y: .55rem
-  }
-
-  .hero .eyebrow {
-    font-size: .68rem;
-    letter-spacing: .11em;
-    margin-bottom: .35rem
-  }
-
-  .hero-title {
-    font-size: clamp(1.75rem, 7.2vw, 2.2rem);
-    line-height: 1.03;
-    margin-bottom: .45rem
-  }
-
-  .hero-sub {
-    font-size: clamp(1rem, 4.5vw, 1.2rem);
-    line-height: 1.25;
-    margin-bottom: .45rem
-  }
-
-  .hero-text {
-    font-size: .9rem;
-    line-height: 1.35;
-    margin-bottom: .45rem
-  }
-
-  .hero-points {
-    margin: .55rem 0 .7rem;
-    gap: .25rem;
-    font-size: .86rem;
-    line-height: 1.25
-  }
-
-  .hero-points li {
-    align-items: flex-start
-  }
-
-  .hero-points .ic {
-    margin-top: .1rem
-  }
-
-  .hero-cta {
-    gap: .5rem
-  }
-
-  .hero-cta .btn {
-    flex: 1 1 0%;
-    min-width: 0;
-    padding: .55rem .5rem;
-    font-size: .9rem
-  }
-
-  .hero-contact {
-    display: none
-  }
-
-  .hero-visual {
-    max-width: min(100%, 260px)
-  }
-
-  .hero-photo {
-    border-radius: 20px
-  }
-
-  .hero-visual .ig-post-card,
-  .hero-visual .chip-float,
-  .hero-visual .story-stack {
-    display: none
-  }
-}
-
-@media(max-height:800px) and (min-width:576px) {
-  .hero {
-    padding: .4rem 0 1.5rem
-  }
-
-  .hero-panel {
-    padding: 1.15rem clamp(1rem, 2.5vw, 2rem)
-  }
-
-  .hero-title {
-    font-size: clamp(1.8rem, 4.2vh, 2.5rem);
-    margin-bottom: .5rem
-  }
-
-  .hero-sub {
-    font-size: clamp(1rem, 2.2vh, 1.3rem);
-    margin-bottom: .45rem
-  }
-
-  .hero-text {
-    font-size: .92rem;
-    line-height: 1.4;
-    margin-bottom: .45rem
-  }
-
-  .hero-points {
-    margin: .6rem 0 .75rem;
-    gap: .25rem;
-    font-size: .9rem
-  }
-
-  .hero-contact {
-    display: none
-  }
-
-  .hero-visual {
-    max-width: min(100%, 38svh)
-  }
-}
-
-@media(max-height:700px) and (max-width:575.98px) {
-  .hero-visual {
-    display: none
-  }
-
-  .hero-panel {
-    padding-top: .8rem;
-    padding-bottom: .9rem
-  }
-
-  .hero-title {
-    font-size: clamp(1.65rem, 7vw, 1.9rem)
-  }
-
-  .hero-sub {
-    font-size: 1rem
-  }
-
-  .hero-text {
-    font-size: .86rem
-  }
-
-  .hero-points {
-    font-size: .82rem;
-    margin: .4rem 0 .55rem
-  }
 }
 
 @media(max-width:360px) {
