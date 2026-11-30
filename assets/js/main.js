@@ -3,7 +3,6 @@
   document.documentElement.classList.add("js");
   var $ = function (s, r) { return (r || document).querySelector(s); };
   var $$ = function (s, r) { return Array.prototype.slice.call((r || document).querySelectorAll(s)); };
-  var reduce = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches;
 
   /* ---------- image fallback: local file -> Unsplash download URL -> styled placeholder ---------- */
   document.addEventListener("error", function (ev) {
@@ -25,36 +24,57 @@
     if (up) up.classList.toggle("show", y > 600);
   }
   window.addEventListener("scroll", onScroll, { passive: true }); onScroll();
-  if (up) up.addEventListener("click", function () { window.scrollTo({ top: 0, behavior: reduce ? "auto" : "smooth" }); });
+  if (up) up.addEventListener("click", function () { window.scrollTo({ top: 0, behavior: "smooth" }); });
 
   /* ---------- reveal on scroll + counters ---------- */
   function count(el) {
     var end = parseInt(el.getAttribute("data-count"), 10), t0 = null;
-    if (reduce || isNaN(end)) { el.textContent = end; return; }
+    if (isNaN(end)) { el.textContent = end; return; }
     function step(t) { if (!t0) t0 = t; var p = Math.min((t - t0) / 1200, 1); el.textContent = Math.round(end * (1 - Math.pow(1 - p, 3))); if (p < 1) requestAnimationFrame(step); }
     requestAnimationFrame(step);
   }
   var items = $$(".reveal");
+  function revealElement(n) {
+    if (!n || n.classList.contains("in")) return;
+    n.classList.add("in");
+    $$("[data-count]", n).forEach(count);
+  }
+  function revealInViewport() {
+    var viewportBottom = window.innerHeight - 40;
+    items.forEach(function (n) {
+      var rect = n.getBoundingClientRect();
+      if (rect.top < viewportBottom) revealElement(n);
+    });
+  }
   if ("IntersectionObserver" in window) {
     var io = new IntersectionObserver(function (es) {
       es.forEach(function (e) {
-        if (e.isIntersecting) { e.target.classList.add("in"); $$("[data-count]", e.target).forEach(count); io.unobserve(e.target); }
+        if (e.isIntersecting) { revealElement(e.target); io.unobserve(e.target); }
       });
     }, { threshold: 0.12, rootMargin: "0px 0px -40px 0px" });
-    items.forEach(function (n) {
-      var rect = n.getBoundingClientRect();
-      if (rect.top < window.innerHeight && rect.bottom > 0) n.classList.add("in");
-      io.observe(n);
+    items.forEach(function (n) { io.observe(n); });
+  } else {
+    items.forEach(function (n) { n.classList.add("in"); $$("[data-count]", n).forEach(count); });
+  }
+  revealInViewport();
+  var revealFrame = null;
+  function scheduleReveal() {
+    if (revealFrame) return;
+    revealFrame = requestAnimationFrame(function () {
+      revealInViewport();
+      revealFrame = null;
     });
-  } else { items.forEach(function (n) { n.classList.add("in"); }); }
+  }
+  window.addEventListener("scroll", scheduleReveal, { passive: true });
+  window.addEventListener("resize", scheduleReveal);
 
   /* ---------- trending rail arrows ---------- */
   var rail = $(".rail");
   if (rail) {
     var step = function () { return Math.max(rail.clientWidth * 0.7, 280); };
     var prev = $(".rail-prev"), next = $(".rail-next");
-    if (prev) prev.addEventListener("click", function () { rail.scrollBy({ left: -step(), behavior: reduce ? "auto" : "smooth" }); });
-    if (next) next.addEventListener("click", function () { rail.scrollBy({ left: step(), behavior: reduce ? "auto" : "smooth" }); });
+    if (prev) prev.addEventListener("click", function () { rail.scrollBy({ left: -step(), behavior: "smooth" }); });
+    if (next) next.addEventListener("click", function () { rail.scrollBy({ left: step(), behavior: "smooth" }); });
   }
 
   /* ---------- destination region filter ---------- */

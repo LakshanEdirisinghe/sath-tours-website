@@ -506,7 +506,6 @@ select.field{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w
 .fab-up.show{opacity:1;pointer-events:auto}
 .fab .ic{width:1.6rem;height:1.6rem}
 
-@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}.reveal{opacity:1;transform:none}}
 @media(max-width:575.98px){.container,.container-xl{--bs-gutter-x:1.5rem}.h-mix{font-size:1.85rem}.region-copy{padding:1.6rem 1.4rem}.quote-full{padding:1.4rem}.block{padding:1.3rem}.duo-card--2{margin-top:1.6rem}.tier{grid-template-columns:92px 1fr 40px;font-size:.92rem}.stats>div+div .stat{border-left:0}.stat{border-top:0}.collage-a{width:82%}}
 
 .stats.row{margin-inline:0;--bs-gutter-x:0}
