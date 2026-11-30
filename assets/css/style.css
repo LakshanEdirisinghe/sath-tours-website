@@ -806,6 +806,7 @@ img.ph {
   min-height: calc(100vh - 113px);
   min-height: calc(100svh - 113px);
   padding: 1rem 0 2rem;
+
   background-image: linear-gradient(rgba(0, 0, 0, .5), rgba(0, 0, 0, .5)), url("../img/thilina-alagiyawanna-Xtbof2fGlH8-unsplash.jpg");
   background-repeat: no-repeat;
   background-size: cover;
@@ -833,6 +834,25 @@ img.ph {
 
 .hero-message__support {
   color: #fff
+}
+
+.hero-message .hero-message__description {
+  max-width: 46rem;
+  margin: 1rem auto 0;
+  padding: 0 1rem;
+  color: #fff;
+  font-size: clamp(1.5rem, 2vw, 1.25rem);
+  font-weight: 400;
+  line-height: 1.5
+}
+
+.hero-message .hero-message__description::before {
+  content: "";
+  display: block;
+  width: clamp(30rem, 12vw, 6rem);
+  height: 2px;
+  margin: 0 auto 1rem;
+  background: var(--gold)
 }
 
 .hero .liyawel--bottom {
