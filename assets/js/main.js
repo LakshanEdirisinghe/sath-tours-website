@@ -16,22 +16,14 @@
     im.replaceWith(d);
   }, true);
 
-  /* ---------- sticky header shadow + back to top ---------- */
-  var header = $("#siteHeader"), navbar = $("#siteHeader .navbar"), hero = $(".hero"), up = $(".fab-up");
+  /* ---------- back to top ---------- */
+  var up = $(".fab-up");
   function onScroll() {
     var y = window.scrollY || 0;
-    if (header) header.classList.toggle("scrolled", y > 8);
-    if (header && navbar && hero) {
-      var navRect = navbar.getBoundingClientRect();
-      var heroRect = hero.getBoundingClientRect();
-      header.classList.toggle("over-hero", heroRect.top < navRect.bottom && heroRect.bottom > navRect.top);
-    } else if (header) {
-      header.classList.remove("over-hero");
-    }
     if (up) up.classList.toggle("show", y > 600);
   }
-  window.addEventListener("scroll", onScroll, { passive: true }); onScroll();
-  window.addEventListener("resize", onScroll, { passive: true });
+  window.addEventListener("scroll", onScroll, { passive: true });
+  onScroll();
   if (up) up.addEventListener("click", function () { window.scrollTo({ top: 0, behavior: "smooth" }); });
 
   /* ---------- reveal on scroll + counters ---------- */
