@@ -65,7 +65,7 @@ body {
   color: var(--ink);
   background: var(--cream);
   -webkit-font-smoothing: antialiased;
-  overflow-x: hidden
+  overflow-x: clip
 }
 
 h1,
@@ -454,15 +454,29 @@ h1.h-mix {
   z-index: 1030;
   background: rgba(250, 249, 243, .97);
   border-bottom: 1px solid var(--line);
-  transition: box-shadow .3s
+  transition: background-color .35s ease, border-color .35s ease, box-shadow .3s
 }
 
 .site-header.scrolled {
   box-shadow: 0 8px 26px rgba(11, 45, 91, .10)
 }
 
+.site-header.over-hero {
+  background-color: transparent;
+  border-bottom-color: transparent
+}
+
+.site-header.over-hero.scrolled {
+  box-shadow: 0 8px 26px rgba(0, 0, 0, .24)
+}
+
 .navbar {
-  padding: .55rem 0
+  padding: .55rem 0;
+  transition: background-color .35s ease
+}
+
+.site-header.over-hero .navbar {
+  background: linear-gradient(to bottom, rgba(0, 0, 0, .82), rgba(0, 0, 0, .58))
 }
 
 .brand {
@@ -486,7 +500,8 @@ h1.h-mix {
 
 .brand-text b {
   font-size: 1.35rem;
-  color: var(--navy)
+  color: var(--navy);
+  transition: color .35s ease
 }
 
 .brand-text small {
@@ -494,7 +509,8 @@ h1.h-mix {
   letter-spacing: .13em;
   text-transform: uppercase;
   color: var(--gold-3);
-  margin-top: 3px
+  margin-top: 3px;
+  transition: color .35s ease
 }
 
 .navbar-toggler {
@@ -502,7 +518,8 @@ h1.h-mix {
   background: transparent;
   color: var(--navy);
   padding: .4rem;
-  display: inline-flex
+  display: inline-flex;
+  transition: color .35s ease
 }
 
 .navbar-toggler .ic {
@@ -524,7 +541,8 @@ h1.h-mix {
   color: var(--ink) !important;
   font-weight: 400;
   padding: .6rem .85rem !important;
-  position: relative
+  position: relative;
+  transition: color .35s ease
 }
 
 .nav-link::after {
@@ -548,6 +566,32 @@ h1.h-mix {
 
 .nav-link.active {
   font-weight: 700;
+  color: var(--navy) !important
+}
+
+.site-header.over-hero .brand-text b,
+.site-header.over-hero .navbar-toggler {
+  color: #fff
+}
+
+.site-header.over-hero .brand-text small {
+  color: var(--gold-2)
+}
+
+.site-header.over-hero .navbar .nav-link {
+  color: rgba(255, 255, 255, .96) !important
+}
+
+.site-header.over-hero .navbar .nav-link.active,
+.site-header.over-hero .navbar .nav-link:hover {
+  color: var(--gold-2) !important
+}
+
+.site-header.over-hero .offcanvas .nav-link {
+  color: var(--ink) !important
+}
+
+.site-header.over-hero .offcanvas .nav-link.active {
   color: var(--navy) !important
 }
 
@@ -834,7 +878,17 @@ img.ph {
 .hero {
   position: relative;
   padding: 2rem 0 4.2rem;
-    background: red !important;
+  background-image: url("../img/thilina-alagiyawanna-Xtbof2fGlH8-unsplash.jpg");
+  background-repeat: no-repeat;
+
+  /* Scale the image to cover the entire container without stretching */
+  background-size: cover;
+
+  /* Center the image */
+  background-position: center;
+
+  /* Optional: Keep the background fixed while scrolling */
+  background-attachment: fixed;
 }
 
 .hero-panel {
