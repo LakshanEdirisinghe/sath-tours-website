@@ -1,0 +1,23 @@
+.header-grid-contrall{
+    display: grid;
+    /* height: 100vh; */
+}
+
+.one,.three,.two{
+    margin: 0px;
+    text-align: center;
+    
+}
+
+.one{
+
+    background-color: aquamarine;
+}
+
+.two{
+    /* background-color: chocolate; */
+}
+
+.three{
+    background-color: violet;
+}
