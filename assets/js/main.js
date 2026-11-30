@@ -1,5 +1,6 @@
 (function () {
   "use strict";
+  document.documentElement.classList.add("js");
   var $ = function (s, r) { return (r || document).querySelector(s); };
   var $$ = function (s, r) { return Array.prototype.slice.call((r || document).querySelectorAll(s)); };
   var reduce = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches;
@@ -40,15 +41,20 @@
         if (e.isIntersecting) { e.target.classList.add("in"); $$("[data-count]", e.target).forEach(count); io.unobserve(e.target); }
       });
     }, { threshold: 0.12, rootMargin: "0px 0px -40px 0px" });
-    items.forEach(function (n) { io.observe(n); });
+    items.forEach(function (n) {
+      var rect = n.getBoundingClientRect();
+      if (rect.top < window.innerHeight && rect.bottom > 0) n.classList.add("in");
+      io.observe(n);
+    });
   } else { items.forEach(function (n) { n.classList.add("in"); }); }
 
   /* ---------- trending rail arrows ---------- */
   var rail = $(".rail");
   if (rail) {
     var step = function () { return Math.max(rail.clientWidth * 0.7, 280); };
-    $(".rail-prev").addEventListener("click", function () { rail.scrollBy({ left: -step(), behavior: "smooth" }); });
-    $(".rail-next").addEventListener("click", function () { rail.scrollBy({ left: step(), behavior: "smooth" }); });
+    var prev = $(".rail-prev"), next = $(".rail-next");
+    if (prev) prev.addEventListener("click", function () { rail.scrollBy({ left: -step(), behavior: reduce ? "auto" : "smooth" }); });
+    if (next) next.addEventListener("click", function () { rail.scrollBy({ left: step(), behavior: reduce ? "auto" : "smooth" }); });
   }
 
   /* ---------- destination region filter ---------- */
