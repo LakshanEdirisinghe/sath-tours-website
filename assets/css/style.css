@@ -975,6 +975,10 @@ img.ph {
   background: #fff;
 }
 
+.why-sath > .mandala-deco {
+  opacity: .08;
+}
+
 .why-sath__heading {
   margin-bottom: 2.5rem;
 }
