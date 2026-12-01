@@ -435,9 +435,9 @@ h1.h-mix {
   border-bottom: 1px solid var(--line)
 }
 
-.navbar {
+/* .navbar {
   padding: .55rem 0
-}
+} */
 
 .brand {
   display: inline-flex;
@@ -448,7 +448,9 @@ h1.h-mix {
 
 .brand img {
   border-radius: 50%;
-  box-shadow: 0 0 0 2px var(--gold), 0 4px 12px rgba(11, 45, 91, .18);
+  /* padding: 0px; */
+  margin: 0px;
+  /* box-shadow: 0 0 0 2px var(--gold), 0 4px 12px rgba(11, 45, 91, .18); */
   object-fit: cover
 }
 
@@ -807,7 +809,7 @@ img.ph {
   min-height: calc(100svh - 113px);
   padding: 1rem 0 2rem;
 
-  background-image: linear-gradient(rgba(0, 0, 0, .5), rgba(0, 0, 0, .5)), url("../img/thilina-alagiyawanna-Xtbof2fGlH8-unsplash.jpg");
+ background-image: linear-gradient(#0b2d5b, rgba(0, 0, 0, .5)), url(../img/thilina-alagiyawanna-Xtbof2fGlH8-unsplash.jpg);
   background-repeat: no-repeat;
   background-size: cover;
   background-position: center;
@@ -874,15 +876,6 @@ img.ph {
   font-weight:600;
   line-height: 1.5
 }
-
-/* .hero-message .hero-message__description::before {
-  content: "";
-  display: block;
-  width: clamp(3rem, 12vw, 6rem);
-  height: 2px;
-  margin: 0 auto 1rem;
-  background: var(--gold)
-} */
 
 .hero .liyawel--bottom {
   height: 30px;
