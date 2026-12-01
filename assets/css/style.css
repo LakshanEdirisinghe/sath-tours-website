@@ -820,7 +820,7 @@ img.ph {
   text-align: center;
   font-size: clamp(2rem, 6vw, 4.5rem);
   font-weight: 700;
-  line-height: 1.15;
+  line-height: 1.19;
   text-shadow: 0 3px 12px rgba(0, 0, 0, .75)
 }
 
@@ -834,26 +834,55 @@ img.ph {
 
 .hero-message__support {
   color: #fff
+  
+
+}
+
+.hero-message__underline {
+  position: relative;
+  display: inline-block;
+}
+
+.hero-message__underline-stroke {
+  position: absolute;
+  bottom: -0.4em;
+  left: -4%;
+  width: 108%;
+  height: .4em;
+  overflow: visible;
+  color: var(--gold);
+  pointer-events: none;
+}
+
+.hero-message__underline-stroke path {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-width: 5;
+}
+
+.hero-message__underline-stroke path:last-child {
+  stroke-width: 3;
 }
 
 .hero-message .hero-message__description {
   max-width: 46rem;
-  margin: 1rem auto 0;
+  margin: 4rem auto 0;
   padding: 0 1rem;
   color: #fff;
-  font-size: clamp(1.5rem, 2vw, 1.25rem);
-  font-weight: 400;
+  font-size: clamp(1rem, 2vw, 1.25rem);
+  font-weight:600;
   line-height: 1.5
 }
 
-.hero-message .hero-message__description::before {
+/* .hero-message .hero-message__description::before {
   content: "";
   display: block;
-  width: clamp(30rem, 12vw, 6rem);
+  width: clamp(3rem, 12vw, 6rem);
   height: 2px;
   margin: 0 auto 1rem;
   background: var(--gold)
-}
+} */
 
 .hero .liyawel--bottom {
   height: 30px;
@@ -876,7 +905,7 @@ img.ph {
   }
 
   .hero-message {
-    font-size: clamp(1rem, 5vw, 2rem)
+    font-size: clamp(1.4rem, 7vw, 2.25rem)
   }
 }
 
