@@ -435,10 +435,6 @@ h1.h-mix {
   border-bottom: 1px solid var(--line)
 }
 
-/* .navbar {
-  padding: .55rem 0
-} */
-
 .brand {
   display: inline-flex;
   align-items: center;
@@ -448,9 +444,6 @@ h1.h-mix {
 
 .brand img {
   border-radius: 50%;
-  /* padding: 0px; */
-  margin: 0px;
-  /* box-shadow: 0 0 0 2px var(--gold), 0 4px 12px rgba(11, 45, 91, .18); */
   object-fit: cover
 }
 
@@ -878,7 +871,6 @@ img.ph {
 }
 
 .hero-message__actions {
-
   display: flex;
   flex-wrap: wrap;
   justify-content: center;
