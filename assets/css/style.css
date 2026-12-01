@@ -1016,13 +1016,21 @@ img.ph {
 }
 
 .why-sath__image {
-  display: block;
+  display: grid;
   width: min(100%, 10rem);
   aspect-ratio: 1;
-  overflow: hidden;
-  border: 1px solid rgba(11, 45, 91, .12);
+  place-items: center;
+  border: 2px solid rgba(212, 175, 55, .4);
   border-radius: 50%;
+  background: var(--grad-navy);
+  box-shadow: 0 4px 12px rgba(11, 45, 91, .12);
+  color: var(--gold-2);
   transition: transform .25s ease;
+}
+
+.why-sath__icon {
+  width: clamp(3rem, 4.5vw, 4rem);
+  height: clamp(3rem, 4.5vw, 4rem);
 }
 
 .why-sath__image img {
