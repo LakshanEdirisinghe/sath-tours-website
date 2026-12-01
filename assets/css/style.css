@@ -432,7 +432,8 @@ h1.h-mix {
   top: 0;
   z-index: 1030;
   background: var(--cream);
-  border-bottom: 1px solid var(--line)
+  border-bottom: 1px solid var(--line);
+  box-shadow: 0 2px 8px rgba(11, 45, 91, .08)
 }
 
 .brand {
