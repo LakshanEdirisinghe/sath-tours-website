@@ -417,15 +417,15 @@ h1.h-mix {
   gap: 1.4rem
 }
 
-.pill-24 {
-  background: var(--grad-gold);
-  color: var(--navy-3);
+/* .pill-24 {
+  /* background: var(--grad-gold); 
+  color: var(--mist);
   font-weight: 700;
   font-size: .72rem;
   letter-spacing: .08em;
   padding: .12rem .6rem;
   border-radius: 999px
-}
+} */
 
 .site-header {
   position: sticky;
