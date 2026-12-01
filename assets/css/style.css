@@ -877,6 +877,27 @@ img.ph {
   line-height: 1.5
 }
 
+.hero-message__actions {
+
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1.75rem;
+  margin: 4.5rem 5rem 0;
+}
+
+.hero-message__actions .btn {
+  text-shadow: none;
+}
+
+.hero-message__actions .hero-message__explore,
+.hero-message__actions .hero-message__explore:hover {
+  background: transparent;
+  color: #fff;
+  border: 3px solid #fff;
+  box-shadow: none;
+}
+
 .hero .liyawel--bottom {
   height: 30px;
   background-size: 22px 30px
@@ -899,6 +920,11 @@ img.ph {
 
   .hero-message {
     font-size: clamp(1.4rem, 7vw, 2.25rem)
+  }
+
+  .hero-message__actions .btn {
+    flex: 1 1 100%;
+    max-width: 14rem;
   }
 }
 
