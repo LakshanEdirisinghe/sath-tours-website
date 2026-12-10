@@ -210,7 +210,8 @@ def footer(p):
 </div>
 <div class="foot-bottom"><div class="container">
   <span>© 2026 SATH Tours (South Asian Travel Horizons). Kandy, Sri Lanka.</span>
-  <span>Photography via <a href="https://unsplash.com" target="_blank" rel="noopener">Unsplash</a></span>
+  <span>Developed by LakZan (ayomaledirisingha@gmail.com)</span>
+  <span>Last updated: December 11, 2026</span>
 </div></div>
 </footer>
 <a class="fab fab-wa" href="https://wa.me/{WHATSAPP}" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">{ic("whatsapp")}</a>
