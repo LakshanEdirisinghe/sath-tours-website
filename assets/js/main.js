@@ -77,6 +77,54 @@
     if (next) next.addEventListener("click", function () { rail.scrollBy({ left: step(), behavior: "smooth" }); });
   }
 
+  /* ---------- home region tabs autoplay ---------- */
+  var regionSection = $("#regions");
+  if (regionSection) {
+    var regionTabs = $$(".story-tab[data-bs-toggle='pill']", regionSection);
+    if (regionTabs.length > 1) {
+      var REGION_AUTOPLAY_DELAY = 5000;
+      var regionTimer = null;
+      function isRegionAutoplayPaused() {
+        return document.hidden || regionTabs.some(function (tab) {
+          return tab.matches(":hover, :focus-visible");
+        });
+      }
+      function pauseRegionAutoplay() {
+        window.clearTimeout(regionTimer);
+        regionTimer = null;
+      }
+      function scheduleNextRegion() {
+        pauseRegionAutoplay();
+        if (isRegionAutoplayPaused()) return;
+        regionTimer = window.setTimeout(function () {
+          var bounds = regionSection.getBoundingClientRect();
+          var isVisible = bounds.bottom > 0 && bounds.top < window.innerHeight;
+          if (!isVisible) {
+            scheduleNextRegion();
+            return;
+          }
+          var activeIndex = regionTabs.findIndex(function (tab) { return tab.classList.contains("active"); });
+          var nextTab = regionTabs[(activeIndex + 1) % regionTabs.length];
+          window.bootstrap.Tab.getOrCreateInstance(nextTab).show();
+        }, REGION_AUTOPLAY_DELAY);
+      }
+      regionTabs.forEach(function (tab) {
+        tab.addEventListener("mouseenter", pauseRegionAutoplay);
+        tab.addEventListener("mouseleave", scheduleNextRegion);
+        tab.addEventListener("focusin", function () {
+          if (tab.matches(":focus-visible")) pauseRegionAutoplay();
+        });
+        tab.addEventListener("focusout", function () { window.setTimeout(scheduleNextRegion, 0); });
+        tab.addEventListener("shown.bs.tab", scheduleNextRegion);
+      });
+      document.addEventListener("visibilitychange", function () {
+        if (document.hidden) pauseRegionAutoplay();
+        else scheduleNextRegion();
+      });
+      scheduleNextRegion();
+    }
+  }
+
   /* ---------- destination region filter ---------- */
   $$(".chip-filter[data-filter]").forEach(function (b) {
     b.addEventListener("click", function () {
@@ -194,7 +242,7 @@
         var fd = new FormData(); data.forEach(function (d) { fd.append(d[0], d[1]); }); fd.append("_subject", subject);
         fetch(cfg.formEndpoint, { method: "POST", body: fd, headers: { Accept: "application/json" } })
           .then(function (r) { if (!r.ok) throw 0; say("Thank you! Your enquiry has been sent. We will reply shortly.", true); form.reset(); })
-          .catch(function () { say("Sorry, that did not send. Please WhatsApp us on +94 70 442 0441.", false); });
+          .catch(function () { say("Sorry, that did not send. Please WhatsApp us on +94 76 882 8699.", false); });
         return;
       }
       location.href = "mailto:" + cfg.quoteEmail + "?subject=" + encodeURIComponent(subject) + "&body=" + encodeURIComponent(body);

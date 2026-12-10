@@ -1066,7 +1066,7 @@ img.ph {
 }
 
 a.story:hover,
-.story-tab:hover .story {
+.story-tab:not(.active):hover .story {
   transform: scale(1.07) rotate(-4deg)
 }
 
@@ -1088,6 +1088,15 @@ a.story:hover,
   padding: 0;
   max-width: 110px;
   text-align: center
+}
+
+#regions .story-tab {
+  max-width: 10rem
+}
+
+#regions .story {
+  width: 10rem;
+  height: 10rem
 }
 
 .story-tab em {
@@ -1115,6 +1124,17 @@ a.story:hover,
 
 .story-tab.active .story>span {
   animation: ringspin-rev 6s linear infinite
+}
+
+@media(max-width:575.98px) {
+  #regions .story-tab {
+    max-width: 9rem
+  }
+
+  #regions .story {
+    width: 9rem;
+    height: 9rem
+  }
 }
 
 @keyframes ringspin-rev {
