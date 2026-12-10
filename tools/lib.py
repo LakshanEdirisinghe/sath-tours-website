@@ -122,7 +122,7 @@ def header(p, active):
 </div></div>
 <nav class="navbar navbar-expand-xl"><div class="container">
   <a class="brand" href="{p}index.html" aria-label="SATH Tours home">
-    <img src="{p}assets/img/logo-512.jpg" width="60" height="60" alt="SATH Tours logo">
+    <img src="{p}assets/img/logo-512.jpeg" width="60" height="60" alt="SATH Tours logo">
     <span class="brand-text"><b>SATH Tours</b><small>South Asian Travel Horizons</small></span>
   </a>
   <div class="d-flex align-items-center gap-2 order-xl-3">
@@ -132,7 +132,7 @@ def header(p, active):
   </div>
   <div class="offcanvas offcanvas-end" tabindex="-1" id="mainMenu" aria-labelledby="mainMenuLabel">
     <div class="offcanvas-header">
-      <a class="brand" href="{p}index.html"><img src="{p}assets/img/logo-512.jpg" width="48" height="48" alt=""><span class="brand-text" id="mainMenuLabel"><b>SATH Tours</b></span></a>
+      <a class="brand" href="{p}index.html"><img src="{p}assets/img/logo-512.jpeg" width="48" height="48" alt=""><span class="brand-text" id="mainMenuLabel"><b>SATH Tours</b></span></a>
       <button type="button" class="btn-close-ic" data-bs-dismiss="offcanvas" aria-label="Close">{icon("x")}</button>
     </div>
     <div class="offcanvas-body">
@@ -180,7 +180,7 @@ def footer(p):
 <div class="container foot-main">
   <div class="row g-4 g-lg-5">
     <div class="col-lg-4">
-      <a class="brand brand--foot" href="{p}index.html"><img src="{p}assets/img/logo-512.jpg" width="64" height="64" alt="SATH Tours logo"><span class="brand-text"><b>SATH Tours</b><small>South Asian Travel Horizons</small></span></a>
+      <a class="brand brand--foot" href="{p}index.html"><img src="{p}assets/img/logo-512.jpeg" width="64" height="64" alt="SATH Tours logo"><span class="brand-text"><b>SATH Tours</b><small>South Asian Travel Horizons</small></span></a>
       <p class="foot-about">A Sri Lanka inbound tours and destination management company based in Kandy. Ready-made packages and tailor-made private holidays, with hotels, a driver-guide and transport arranged.</p>
       <div class="foot-social">
         <a href="{INSTAGRAM}" target="_blank" rel="noopener" aria-label="Instagram">{ic("instagram")}</a>
@@ -230,7 +230,7 @@ def page(title, body, p="", active="", desc="", extra_head="", quote=True, quote
 <meta property="og:title" content="{e(title)} | SATH Tours">
 <meta property="og:description" content="{e(desc)}">
 <meta property="og:type" content="website">
-<link rel="icon" href="{p}assets/img/logo-512.jpg">
+<link rel="icon" href="{p}assets/img/logo-512.jpeg">
 <link rel="stylesheet" href="{p}assets/vendor/bootstrap.min.css">
 <link rel="stylesheet" href="{p}assets/css/style.css">
 {extra_head}
