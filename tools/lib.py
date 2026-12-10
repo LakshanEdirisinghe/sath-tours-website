@@ -75,7 +75,7 @@ def liyawel(kind=1, tone="dark", cls=""):
 def h2(light, bold, tag="h2", cls=""):
     return f'<{tag} class="h-mix {cls}">{e(light)} <strong>{e(bold)}</strong></{tag}>'
 
-def eyebrow(t): return f'<span class="eyebrow">{e(t)}</span>'
+def eyebrow(_): return ""
 
 def sec_head(eb, light, bold, sub="", center=True, extra=""):
     c = " text-center mx-auto" if center else ""
@@ -107,38 +107,40 @@ def pages_nav(p, active):
     ])
 
 def header(p, active):
-    return f'''<div class="topbar"><div class="container">
-  <a href="mailto:{EMAIL}">{ic("mail")}<span>{EMAIL}</span></a>
+    def icon(name):
+        return f'<svg class="ic " aria-hidden="true"><use href="{p}assets/svg/icons.svg#i-{name}"/></svg>'
+
+    return f'''<header class="site-header" id="siteHeader">
+<div class="topbar"><div class="container">
+  <a href="mailto:{EMAIL}">{icon("mail")}<span>{EMAIL}</span></a>
   <div class="topbar-right d-none d-md-flex">
-    <a href="tel:{PHONE_TEL}">{ic("phone")}<span>{PHONE_DISPLAY}</span></a>
-    <a href="https://wa.me/{WHATSAPP}" target="_blank" rel="noopener">{ic("whatsapp")}<span>WhatsApp</span></a>
-    <a href="{INSTAGRAM}" target="_blank" rel="noopener" aria-label="Instagram">{ic("instagram")}<span>@sath.tours</span></a>
-    <span class="pill-24">24/7</span>
+    <a href="tel:{PHONE_TEL}">{icon("phone")}<span>{PHONE_DISPLAY} <span>(24/7)</span></span></a>
+    <a href="https://wa.me/{WHATSAPP}" target="_blank" rel="noopener">{icon("whatsapp")}<span>WhatsApp</span></a>
+    <a href="{INSTAGRAM}" target="_blank" rel="noopener" aria-label="Instagram">{icon("instagram")}<span>@sath.tours</span></a>
   </div>
-  <a class="d-md-none" href="tel:{PHONE_TEL}" aria-label="Call SATH Tours">{ic("phone")}</a>
+  <a class="d-md-none" href="tel:{PHONE_TEL}" aria-label="Call SATH Tours">{icon("phone")}</a>
 </div></div>
-<header class="site-header" id="siteHeader">
 <nav class="navbar navbar-expand-xl"><div class="container">
   <a class="brand" href="{p}index.html" aria-label="SATH Tours home">
-    <img src="{p}assets/img/logo-512.jpg" width="56" height="56" alt="SATH Tours logo">
+    <img src="{p}assets/img/logo-512.jpeg" width="60" height="60" alt="SATH Tours logo">
     <span class="brand-text"><b>SATH Tours</b><small>South Asian Travel Horizons</small></span>
   </a>
   <div class="d-flex align-items-center gap-2 order-xl-3">
     <a class="btn btn-gold btn-sm d-xl-none" href="{p}contact.html#quote">Get a Quote</a>
     <a class="btn btn-gold d-none d-xl-inline-flex" href="{p}contact.html#quote">Get a Quote</a>
-    <button class="navbar-toggler" type="button" data-bs-toggle="offcanvas" data-bs-target="#mainMenu" aria-controls="mainMenu" aria-label="Open menu">{ic("menu")}</button>
+    <button class="navbar-toggler" type="button" data-bs-toggle="offcanvas" data-bs-target="#mainMenu" aria-controls="mainMenu" aria-label="Open menu">{icon("menu")}</button>
   </div>
   <div class="offcanvas offcanvas-end" tabindex="-1" id="mainMenu" aria-labelledby="mainMenuLabel">
     <div class="offcanvas-header">
-      <a class="brand" href="{p}index.html"><img src="{p}assets/img/logo-512.jpg" width="48" height="48" alt=""><span class="brand-text" id="mainMenuLabel"><b>SATH Tours</b></span></a>
-      <button type="button" class="btn-close-ic" data-bs-dismiss="offcanvas" aria-label="Close">{ic("x")}</button>
+      <a class="brand" href="{p}index.html"><img src="{p}assets/img/logo-512.jpeg" width="48" height="48" alt=""><span class="brand-text" id="mainMenuLabel"><b>SATH Tours</b></span></a>
+      <button type="button" class="btn-close-ic" data-bs-dismiss="offcanvas" aria-label="Close">{icon("x")}</button>
     </div>
     <div class="offcanvas-body">
       <ul class="navbar-nav mx-xl-auto">{pages_nav(p, active)}</ul>
       <div class="offcanvas-foot d-xl-none">
-        <a class="btn btn-navy w-100" href="https://wa.me/{WHATSAPP}">{ic("whatsapp")} Free consultation on WhatsApp</a>
-        <a class="contact-line" href="tel:{PHONE_TEL}">{ic("phone")} {PHONE_DISPLAY}</a>
-        <a class="contact-line" href="mailto:{EMAIL}">{ic("mail")} {EMAIL}</a>
+        <a class="btn btn-navy w-100" href="https://wa.me/{WHATSAPP}">{icon("whatsapp")} Free consultation on WhatsApp</a>
+        <a class="contact-line" href="tel:{PHONE_TEL}">{icon("phone")} {PHONE_DISPLAY}</a>
+        <a class="contact-line" href="mailto:{EMAIL}">{icon("mail")} {EMAIL}</a>
       </div>
     </div>
   </div>
@@ -178,7 +180,7 @@ def footer(p):
 <div class="container foot-main">
   <div class="row g-4 g-lg-5">
     <div class="col-lg-4">
-      <a class="brand brand--foot" href="{p}index.html"><img src="{p}assets/img/logo-512.jpg" width="64" height="64" alt="SATH Tours logo"><span class="brand-text"><b>SATH Tours</b><small>South Asian Travel Horizons</small></span></a>
+      <a class="brand brand--foot" href="{p}index.html"><img src="{p}assets/img/logo-512.jpeg" width="64" height="64" alt="SATH Tours logo"><span class="brand-text"><b>SATH Tours</b><small>South Asian Travel Horizons</small></span></a>
       <p class="foot-about">A Sri Lanka inbound tours and destination management company based in Kandy. Ready-made packages and tailor-made private holidays, with hotels, a driver-guide and transport arranged.</p>
       <div class="foot-social">
         <a href="{INSTAGRAM}" target="_blank" rel="noopener" aria-label="Instagram">{ic("instagram")}</a>
@@ -208,7 +210,8 @@ def footer(p):
 </div>
 <div class="foot-bottom"><div class="container">
   <span>© 2026 SATH Tours (South Asian Travel Horizons). Kandy, Sri Lanka.</span>
-  <span>Photography via <a href="https://unsplash.com" target="_blank" rel="noopener">Unsplash</a></span>
+  <span>Developed by LakZan (ayomaledirisingha@gmail.com)</span>
+  <span>Last updated: December 11, 2026</span>
 </div></div>
 </footer>
 <a class="fab fab-wa" href="https://wa.me/{WHATSAPP}" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">{ic("whatsapp")}</a>
@@ -228,7 +231,7 @@ def page(title, body, p="", active="", desc="", extra_head="", quote=True, quote
 <meta property="og:title" content="{e(title)} | SATH Tours">
 <meta property="og:description" content="{e(desc)}">
 <meta property="og:type" content="website">
-<link rel="icon" href="{p}assets/img/logo-512.jpg">
+<link rel="icon" href="{p}assets/img/logo-512.jpeg">
 <link rel="stylesheet" href="{p}assets/vendor/bootstrap.min.css">
 <link rel="stylesheet" href="{p}assets/css/style.css">
 {extra_head}

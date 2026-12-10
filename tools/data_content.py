@@ -1,6 +1,6 @@
-PHONE_DISPLAY = "+94 70 442 0441"
-PHONE_TEL = "+94704420441"
-WHATSAPP = "94704420441"
+PHONE_DISPLAY = "+94 76 882 8699"
+PHONE_TEL = "+94768828699"
+WHATSAPP = "94768828699"
 EMAIL = "info@sathtours.com"
 QUOTE_EMAIL = "kirubagaransadhurshan@gmail.com"   # quote forms are sent here (see assets/js/config.js)
 INSTAGRAM = "https://www.instagram.com/sath.tours"
@@ -267,7 +267,7 @@ FAQ = [
  ("Is travel insurance required?","We strongly recommend comprehensive travel insurance with medical cover for every traveller."),
  ("What's the best season for each region?","South & west coast: Nov–Apr. East coast: May–Sep. Hill country: Jan–Apr and Jul–Sep. Cultural Triangle: Jan–Sep. Wildlife parks: Yala is best Feb–Jul. See the table above."),
  ("Can you arrange train tickets?","Yes, where seats are available. Reserved seats on scenic routes sell out, so tell us early."),
- ("How do I reach you in an emergency?","Call or WhatsApp +94 70 442 0441, 24/7. You will always have a single point of contact and your driver-guide on the ground."),
+ ("How do I reach you in an emergency?","Call or WhatsApp +94 76 882 8699, 24/7. You will always have a single point of contact and your driver-guide on the ground."),
  ("What services do you provide (tours, MICE, accessible tourism)?","We design programmes and manage logistics and suppliers, and provide multilingual guides, tour escorts and special-interest guides. We also arrange MICE groups and accessible tourism. Tell us what you need."),
  ("How do you support sustainable tourism?","We avoid elephant rides and animal-handling attractions, choose responsible wildlife operators, and work with local guides and suppliers so more of your spend stays in the communities you visit."),
  ("How do I pay, and what's the payment policy?","Pay a 50% deposit to confirm, and the balance 7 days before arrival. We will share payment options in your quote."),
