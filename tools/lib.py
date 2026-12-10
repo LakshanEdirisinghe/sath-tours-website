@@ -75,7 +75,7 @@ def liyawel(kind=1, tone="dark", cls=""):
 def h2(light, bold, tag="h2", cls=""):
     return f'<{tag} class="h-mix {cls}">{e(light)} <strong>{e(bold)}</strong></{tag}>'
 
-def eyebrow(t): return f'<span class="eyebrow">{e(t)}</span>'
+def eyebrow(_): return ""
 
 def sec_head(eb, light, bold, sub="", center=True, extra=""):
     c = " text-center mx-auto" if center else ""
