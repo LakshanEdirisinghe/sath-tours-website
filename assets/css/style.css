@@ -421,8 +421,7 @@ h1.h-mix {
 }
 
 .brand img {
-  border-radius: 50%;
-  object-fit: cover
+  object-fit: contain
 }
 
 .brand-text {

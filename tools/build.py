@@ -41,7 +41,7 @@ def home():
         <div class="hero-visual">
           <div class="hero-photo">{img("sigiriya1", p, "arch-img", eager=True, alt="Sigiriya rock fortress, Sri Lanka")}</div>
           <div class="ig-post-card float-a">
-            <div class="ig-head"><img src="assets/img/logo-512.jpeg" alt="" width="36" height="36"><div><b>sath.tours</b><small>Sigiriya, Sri Lanka</small></div></div>
+            <div class="ig-head"><img src="assets/img/site-logo.png" alt="" width="36" height="36"><div><b>sath.tours</b><small>Sigiriya, Sri Lanka</small></div></div>
             <div class="ig-actions">{ic("heart")}{ic("comment")}{ic("send")}<span class="ms-auto">{ic("bookmark")}</span></div>
           </div>
           <div class="chip-float float-b">{ic("headset")} Free consultation · 24/7</div>
@@ -187,7 +187,7 @@ def home():
 <section class="section section--sand pb-5" id="instagram">
   <div class="container">
     <div class="d-flex flex-wrap align-items-center justify-content-between gap-3 mb-4">
-      <div class="ig-profile"><span class="story story--lg"><span><img src="assets/img/logo-512.jpeg" alt="SATH Tours"></span></span><div><b>sath.tours</b><small>South Asian Travel Horizons</small></div></div>
+      <div class="ig-profile"><span class="story story--lg"><span><img src="assets/img/site-logo.png" alt="SATH Tours"></span></span><div><b>sath.tours</b><small>South Asian Travel Horizons</small></div></div>
       <a class="btn btn-navy" href="{INSTAGRAM}" target="_blank" rel="noopener">{ic("instagram")} Follow on Instagram</a>
     </div>
     <div class="ig-grid">{ig}</div>
@@ -388,7 +388,7 @@ def tours():
   <div><dt>Duration</dt><dd>{t["days"]} Days · {t["days"]-1} Nights</dd></div><div><dt>Stops</dt><dd>{e(dest_label)}</dd></div></dl>
   <a class="link-gold" href="#inclusions">Show inclusions</a>
   <div class="price-note"><span>Price</span><b>Personal quote</b><small>No hidden or booking fees. Price won't change after booking.</small></div>
-  <div class="consultant"><img src="{p}assets/img/logo-512.jpeg" alt="" width="48" height="48"><p><b>Hello! We're your SATH consultants.</b> We're online 24/7 and free to chat. Tap Get a Quote or WhatsApp and we'll plan your dream trip.</p></div>
+  <div class="consultant"><img src="{p}assets/img/site-logo.png" alt="" width="48" height="48"><p><b>Hello! We're your SATH consultants.</b> We're online 24/7 and free to chat. Tap Get a Quote or WhatsApp and we'll plan your dream trip.</p></div>
   <a class="btn btn-gold w-100" href="{p}contact.html#quote">Get a Quote</a>
   <a class="btn btn-navy w-100 mt-2" href="https://wa.me/{WHATSAPP}?text=Hello%20SATH%20Tours%2C%20I%27m%20interested%20in%20{e(t["name"]).replace(" ","%20")}." target="_blank" rel="noopener">{ic("whatsapp")} Ask on WhatsApp</a>
 </div>'''
