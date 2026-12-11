@@ -193,8 +193,11 @@ def home():
     <div class="ig-grid">{ig}</div>
   </div>
 </section>'''
+    hero_preload = ('<link rel="preload" as="image" href="assets/img/responsive/hero-background-1920.webp" media="(min-width: 768px)">'
+                    '<link rel="preload" as="image" href="assets/img/responsive/hero-background-1200.webp" media="(max-width: 767.98px)">')
     write("index.html", page("Sri Lanka Tours, Private Holidays & Tailor-Made Trips", body, p, "home",
-        "Plan your Sri Lanka holiday with SATH Tours: ready-made and tailor-made private trips with one accountable consultant, a private driver-guide and a price that won't change."))
+        "Plan your Sri Lanka holiday with SATH Tours: ready-made and tailor-made private trips with one accountable consultant, a private driver-guide and a price that won't change.",
+        extra_head=hero_preload))
 
 # ====================================================================== ABOUT
 def about():

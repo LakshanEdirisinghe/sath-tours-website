@@ -62,12 +62,17 @@ def sprite():
 def ic(name, cls=""):
     return f'<svg class="ic {cls}" aria-hidden="true"><use href="#i-{name}"/></svg>'
 
-def img(key, p="", cls="", alt=None, eager=False, w=1600):
+def img(key, p="", cls="", alt=None, eager=False, w=1200):
     pid, a = IMAGES[key]
     alt = e(alt or a)
     load = 'loading="eager" fetchpriority="high"' if eager else 'loading="lazy" decoding="async"'
+    responsive = ", ".join(
+        f"{p}assets/img/responsive/{key}-{width}.webp {width}w"
+        for width in (480, 800, 1200)
+    )
     return (f'<img class="ph {cls}" src="{p}assets/img/{key}.jpg" '
-            f'data-fallback="https://unsplash.com/photos/{pid}/download?force=true&amp;w={w}" alt="{alt}" {load}>')
+            f'srcset="{responsive}" sizes="(max-width: 767px) 90vw, 50vw" '
+            f'data-fallback="https://unsplash.com/photos/{pid}/download?force=true&amp;w={w}&amp;q=75" alt="{alt}" {load}>')
 
 def liyawel(kind=1, tone="dark", cls=""):
     return f'<div class="liyawel liyawel--{kind} liyawel--{tone} {cls}" role="presentation"></div>'

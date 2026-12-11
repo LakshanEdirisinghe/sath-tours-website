@@ -9,7 +9,13 @@
     var im = ev.target;
     if (!im || im.tagName !== "IMG" || !im.classList.contains("ph")) return;
     var fb = im.getAttribute("data-fallback");
-    if (fb && !im.dataset.tried) { im.dataset.tried = "1"; im.src = fb; return; }
+    if (fb && !im.dataset.tried) {
+      im.dataset.tried = "1";
+      im.removeAttribute("srcset");
+      im.removeAttribute("sizes");
+      im.src = fb;
+      return;
+    }
     var d = document.createElement("div");
     d.className = im.className.replace("ph", "ph-fallback");
     d.setAttribute("role", "img"); d.setAttribute("aria-label", im.alt || "");
