@@ -62,12 +62,17 @@ def sprite():
 def ic(name, cls=""):
     return f'<svg class="ic {cls}" aria-hidden="true"><use href="#i-{name}"/></svg>'
 
-def img(key, p="", cls="", alt=None, eager=False, w=1600):
+def img(key, p="", cls="", alt=None, eager=False, w=1200):
     pid, a = IMAGES[key]
     alt = e(alt or a)
     load = 'loading="eager" fetchpriority="high"' if eager else 'loading="lazy" decoding="async"'
+    responsive = ", ".join(
+        f"{p}assets/img/responsive/{key}-{width}.webp {width}w"
+        for width in (480, 800, 1200)
+    )
     return (f'<img class="ph {cls}" src="{p}assets/img/{key}.jpg" '
-            f'data-fallback="https://unsplash.com/photos/{pid}/download?force=true&amp;w={w}" alt="{alt}" {load}>')
+            f'srcset="{responsive}" sizes="(max-width: 767px) 90vw, 50vw" '
+            f'data-fallback="https://unsplash.com/photos/{pid}/download?force=true&amp;w={w}&amp;q=75" alt="{alt}" {load}>')
 
 def liyawel(kind=1, tone="dark", cls=""):
     return f'<div class="liyawel liyawel--{kind} liyawel--{tone} {cls}" role="presentation"></div>'
@@ -122,7 +127,7 @@ def header(p, active):
 </div></div>
 <nav class="navbar navbar-expand-xl"><div class="container">
   <a class="brand" href="{p}index.html" aria-label="SATH Tours home">
-    <img src="{p}assets/img/logo-512.jpeg" width="60" height="60" alt="SATH Tours logo">
+    <img src="{p}assets/img/site-logo.png" width="60" height="60" alt="SATH Tours logo">
     <span class="brand-text"><b>SATH Tours</b><small>South Asian Travel Horizons</small></span>
   </a>
   <div class="d-flex align-items-center gap-2 order-xl-3">
@@ -132,7 +137,7 @@ def header(p, active):
   </div>
   <div class="offcanvas offcanvas-end" tabindex="-1" id="mainMenu" aria-labelledby="mainMenuLabel">
     <div class="offcanvas-header">
-      <a class="brand" href="{p}index.html"><img src="{p}assets/img/logo-512.jpeg" width="48" height="48" alt=""><span class="brand-text" id="mainMenuLabel"><b>SATH Tours</b></span></a>
+      <a class="brand" href="{p}index.html"><img src="{p}assets/img/site-logo.png" width="48" height="48" alt=""><span class="brand-text" id="mainMenuLabel"><b>SATH Tours</b></span></a>
       <button type="button" class="btn-close-ic" data-bs-dismiss="offcanvas" aria-label="Close">{icon("x")}</button>
     </div>
     <div class="offcanvas-body">
@@ -180,7 +185,7 @@ def footer(p):
 <div class="container foot-main">
   <div class="row g-4 g-lg-5">
     <div class="col-lg-4">
-      <a class="brand brand--foot" href="{p}index.html"><img src="{p}assets/img/logo-512.jpeg" width="64" height="64" alt="SATH Tours logo"><span class="brand-text"><b>SATH Tours</b><small>South Asian Travel Horizons</small></span></a>
+      <a class="brand brand--foot" href="{p}index.html"><img src="{p}assets/img/site-logo.png" width="64" height="64" alt="SATH Tours logo"><span class="brand-text"><b>SATH Tours</b><small>South Asian Travel Horizons</small></span></a>
       <p class="foot-about">A Sri Lanka inbound tours and destination management company based in Kandy. Ready-made packages and tailor-made private holidays, with hotels, a driver-guide and transport arranged.</p>
       <div class="foot-social">
         <a href="{INSTAGRAM}" target="_blank" rel="noopener" aria-label="Instagram">{ic("instagram")}</a>
@@ -231,7 +236,7 @@ def page(title, body, p="", active="", desc="", extra_head="", quote=True, quote
 <meta property="og:title" content="{e(title)} | SATH Tours">
 <meta property="og:description" content="{e(desc)}">
 <meta property="og:type" content="website">
-<link rel="icon" href="{p}assets/img/logo-512.jpeg">
+<link rel="icon" type="image/png" href="{p}assets/img/site-logo.png">
 <link rel="stylesheet" href="{p}assets/vendor/bootstrap.min.css">
 <link rel="stylesheet" href="{p}assets/css/style.css">
 {extra_head}

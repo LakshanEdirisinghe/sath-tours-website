@@ -1,6 +1,7 @@
 # Image manifest: key -> (Unsplash photo id, alt text)
 # Unsplash licence: free to use. Replace any id here, run `python3 tools/download_images.py`,
-# then `python3 tools/build.py` to refresh. Local files live in assets/img/<key>.jpg
+# `python3 tools/optimize_images.py`, then `python3 tools/build.py` to refresh.
+# Local files live in assets/img/<key>.jpg
 IMAGES = {
     "sigiriya1": ("q357pEmGJro", "Sigiriya rock rising above the forest"),
     "sigiriya2": ("Rz9pQ3ZEuTw", "Lion Rock fortress at Sigiriya"),

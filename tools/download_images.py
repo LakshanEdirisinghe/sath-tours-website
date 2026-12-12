@@ -5,10 +5,12 @@
    New Application -> accept the terms -> copy the "Access Key".
 2. Run:  python tools/download_images.py
    (it asks for the key; or set it first:  set UNSPLASH_KEY=your_key   on Windows)
+3. Generate responsive WebP files:  python tools/optimize_images.py
+4. Rebuild the pages:  python tools/build.py
 
 Free demo keys allow 50 requests per hour. If the limit is reached the script stops
 politely: just run it again an hour later. Files already downloaded are skipped.
-Standard library only."""
+This downloader uses the standard library; image optimization requires Pillow."""
 import glob, json, os, re, sys, time, urllib.request, urllib.error
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.join(HERE, "..")
