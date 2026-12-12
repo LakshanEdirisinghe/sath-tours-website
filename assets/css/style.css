@@ -3199,6 +3199,13 @@ select.field {
   font-size: 1.6rem
 }
 
+.brand--foot > img {
+  background-color: var(--cream);
+  border: 2px solid var(--gold);
+  border-radius: 50%;
+  padding: 3px
+}
+
 .brand--foot .brand-text small {
   color: var(--gold)
 }
